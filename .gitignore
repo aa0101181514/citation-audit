@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+*.swp
+.claude/
+
+# 真實案件資料（不上傳 public repo）
+examples/維泰*
+examples/*真實*
